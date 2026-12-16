@@ -1,6 +1,6 @@
 # Step 00: Readiness Check — my results
 
-I have completed checks of this step
+I've taken all seven checks; 3 and 6 need a retake.
 
 ## Tool versions
 
@@ -26,5 +26,5 @@ I have completed checks of this step
 ## Reflection
 
 - What I learned: Reading TypeScript, HTTP and API calls,
-- What was hard, and how I got past it: Keeping state secret
+- What was hard, and how I got past it: Keeping state secret, I have worked in NextJS projects where we keep secrets in .env or .env.local, so i would learn the relevant sections for this purpose.
 - What I will learn next on my own: Terminal, TypeScript, Keeping secrets safe
