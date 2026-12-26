@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local work. .dev.vars is git-ignored: never commit real values.
+# Deployed values are set with: npx cf workers secrets update <NAME>
+BETTER_AUTH_SECRET=replace-with-a-long-random-value
+# Who may create an account, separated by commas.
+ALLOWED_EMAILS=ali@example.com,sara@example.com
