@@ -1,0 +1,9 @@
+# Copy to .dev.vars for local work. .dev.vars is git-ignored: never commit real values.
+# Deployed values are set with: npx cf workers secrets update <NAME>
+BETTER_AUTH_SECRET=replace-with-a-long-random-value
+# Who may create an account, separated by commas.
+ALLOWED_EMAILS=ali@example.com,sara@example.com
+# The Neon connection string of your DEV branch (pooled, ending in sslmode=verify-full).
+# The live server's three values go in .env.step-05, also git-ignored: the first deploy uploads them with
+# npx cf deploy --secrets-file .env.step-05, and db:migrate and db:seed read its DATABASE_URL.
+DATABASE_URL=postgresql://user:password@your-endpoint-pooler.region.aws.neon.tech/neondb?sslmode=verify-full
