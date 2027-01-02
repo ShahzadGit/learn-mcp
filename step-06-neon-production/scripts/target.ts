@@ -1,8 +1,11 @@
 import { readFile } from "node:fs/promises";
 import { parseEnv } from "node:util";
 
-/** Which git-ignored file holds the Neon connection string of each branch. */
-const ENV_FILES: Record<string, string> = { dev: ".dev.vars", "step-06": ".env.step-06" };
+/**
+ * Which git-ignored file holds the OWNER connection string of each Neon branch. It is kept apart from the
+ * Worker's own secrets (.dev.vars, .env.step-06), because a deploy uploads everything in those.
+ */
+const ENV_FILES: Record<string, string> = { dev: ".env.owner.dev", "step-06": ".env.owner.step-06" };
 
 export async function connectionStringFor(target: string): Promise<string> {
 	const envFile = ENV_FILES[target];

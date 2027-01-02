@@ -81,8 +81,8 @@ export function directUrl(connectionString: string): string {
 }
 
 // Runs only from the command line, not when a test imports this file:
-//   npm run db:migrate              the dev branch   (DATABASE_URL in .dev.vars)
-//   npm run db:migrate -- step-06   the live branch  (DATABASE_URL in .env.step-06)
+//   npm run db:migrate              the dev branch   (DATABASE_URL in .env.owner.dev)
+//   npm run db:migrate -- step-06   the live branch  (DATABASE_URL in .env.owner.step-06)
 if (import.meta.main) {
 	const target = process.argv[2] ?? "dev";
 	try {
